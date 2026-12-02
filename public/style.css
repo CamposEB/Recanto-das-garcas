@@ -95,6 +95,11 @@ h2{font-size:clamp(2.1rem,4.6vw,3.2rem);color:var(--folha);margin-bottom:1rem}
 .insta-txt{display:flex;flex-direction:column;line-height:1.25;min-width:0}.insta-txt small{font-size:.8rem;opacity:.85}.insta-txt strong{font-size:1rem;overflow-wrap:anywhere}
 .rodape{padding:1.5rem 1rem;background:var(--folha-esc);color:#d8d4c6;font-size:.9rem;text-align:center}.rodape a{text-decoration:none}
 
+/* Marca d'água do desenvolvedor */
+.rodape .marca-dev{margin-top:.5rem;padding-top:.5rem;border-top:1px solid rgba(255,255,255,.12);font-size:.8rem;opacity:.75}
+.rodape .marca-dev a{font-weight:700;text-decoration:underline;text-underline-offset:3px;color:#f1e6c8}
+.rodape .marca-dev:hover{opacity:1}
+
 .zap{position:fixed;right:1.1rem;bottom:1.1rem;z-index:30;width:58px;height:58px;display:grid;place-items:center;background:#25d366;border-radius:50%;box-shadow:0 6px 20px rgba(0,0,0,.3);transition:transform .2s}.zap:hover{transform:scale(1.08)}
 
 .lightbox{position:fixed;inset:0;z-index:50;display:flex;align-items:center;justify-content:center;background:rgba(15,25,18,.93)}
